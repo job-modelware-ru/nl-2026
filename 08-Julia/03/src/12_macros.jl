@@ -1,16 +1,15 @@
-# Слайд 12. Простой макрос и развёртка синтаксиса.
+# Слайд 12. Макросы и разрешение имени в месте вызова (esc).
 
 macro sayhello(name)
-    return :(println("Hello, ", $name))
+    # esc(name) оставляет выражение name в области видимости вызывающего кода.
+    return :(println("Hello, ", $(esc(name))))
 end
 
 @sayhello "Julia"
+person = "Арина"
+@sayhello person  # Переменная person берётся из контекста вызова.
 
-# Макрос не получает заранее вычисленные значения аргументов.
-# Модифицированный Expr подставляется в место вызова макроса.
 expanded = macroexpand(@__MODULE__, :(@sayhello "World"))
 println("Macro expansion: ", expanded)
 
-# Примеры встроенных макросов из предыдущих презентаций:
 @assert 2 + 2 == 4
-# @time, @threads, @async — другие стандартные макросы.
