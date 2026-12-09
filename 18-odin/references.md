@@ -16,14 +16,15 @@
 
 | Темы | Источник |
 |---|---|
-| История языка и области применения | [FAQ](https://odin-lang.org/docs/faq/), [официальный сайт](https://odin-lang.org/) |
-| Установка, сборка и запуск | [Getting Started](https://odin-lang.org/docs/install/) |
-| Объявления, базовые типы, преобразования, строки и операторы | [Overview: Variable declarations, Basic types, Type conversion, Operators](https://odin-lang.org/docs/overview/) |
+| История языка и области применения | [FAQ](https://odin-lang.org/docs/faq/), [игры на Odin](https://odin-lang.org/games/), [проекты на Odin](https://odin-lang.org/showcase/) |
+| Установка, сборка и запуск | [Getting Started](https://odin-lang.org/docs/install/), [Odin dev-2026-10](https://github.com/odin-lang/Odin/releases/tag/dev-2026-10), [OLS](https://github.com/DanielGavin/ols) |
+| Объявления, строки и операторы | [Overview](https://odin-lang.org/docs/overview/) |
+| Размеры типов и преобразования | [Basic types](https://odin-lang.org/docs/overview/#basic-types), [Implicit type conversions](https://odin-lang.org/docs/overview/#implicit-type-conversions), [размер `int` в FAQ](https://odin-lang.org/docs/faq/#what-is-the-size-of-int) |
 | Условия, циклы, процедуры и defer | [Overview: Control flow statements, Procedures](https://odin-lang.org/docs/overview/) |
 | Массивы, срезы, map, структуры, enum, union и указатели | [Overview: Advanced types](https://odin-lang.org/docs/overview/) |
 | Выделение и освобождение памяти | [base:runtime](https://pkg.odin-lang.org/base/runtime/), [core:mem](https://pkg.odin-lang.org/core/mem/) |
-| Консоль и форматирование | [core:fmt](https://pkg.odin-lang.org/core/fmt/) |
-| Чтение и запись файлов | [core:os](https://pkg.odin-lang.org/core/os/) |
+| Консоль и форматирование | [core:fmt](https://pkg.odin-lang.org/core/fmt/), [core:bufio](https://pkg.odin-lang.org/core/bufio/) |
+| Чтение и запись файлов | [core:os](https://pkg.odin-lang.org/core/os/), [файловые процедуры в dev-2026-10](https://github.com/odin-lang/Odin/blob/dev-2026-10/core/os/file_util.odin) |
 | Разбор чисел и обработка строк в итоговом примере | [core:strconv](https://pkg.odin-lang.org/core/strconv/), [core:strings](https://pkg.odin-lang.org/core/strings/) |
 
 ## Часть 2. Пакеты, обобщения и управление памятью
