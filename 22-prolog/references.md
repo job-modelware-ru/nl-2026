@@ -26,8 +26,11 @@
 ## Презентация 03. Специальные возможности, память, потоки
 
 - [DCG](https://www.swi-prolog.org/pldoc/man?section=DCG) — Definite Clause Grammar
+- [CLP(FD)](https://www.swi-prolog.org/man/clpfd.html) - Constraint Logic Programming over Finite Domains
+- [WAM](https://www.researchgate.net/publication/220986765_Warren's_Abstract_Machine_A_Tutorial_Reconstruction) - Виртуальная Машина
 - [Memory Management](https://www.swi-prolog.org/pldoc/man?section=memory) — garbage_collect
 - [Create And Join Threads](https://www.swi-prolog.org/pldoc/man?section=threadcreate) — thread_create, thread_join
+- [Thread Synchronisation](https://www.swi-prolog.org/pldoc/man?section=threadsync) - mutex
 - [Engine Resource Usage](https://www.swi-prolog.org/pldoc/man?section=engine-resources) — ресурсы движка Prolog
 - [Versions](https://www.swi-prolog.org/versions.md) — информация о версиях и ветках развития
 
